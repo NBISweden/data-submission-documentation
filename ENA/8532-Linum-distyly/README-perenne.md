@@ -104,6 +104,29 @@ I will work on nac-login:
     ```
     * Validation failed, there are duplicated features, and also something about `Abutting features cannot be adjacent between neighbouring exons`
     * I will try update translations to ignore the exons, but this will likely not fix everything. Bioinformatician is informed
+
+## Bioinformaticians fix
+
+I have been looking into the gff situation from L. perenne hap1. The reason for this is that the group noted that in the uploaded gff for the L.perenne hap1, one of the transcripts for the TSS gene has been filtered out. 
+
+Initial file used (from previous) `Linum_perenne_hap1_final_cleaned.gff`
+
+* I removed the 't1STRG.34.1.p1' annotation and replaced it with the t1STRG.34.1.p2 annotation (the group knows this is the right one)
+* I also removed empty lines within the gff:
+    ```
+    sed '/^[[:space:]]*$/d' Linum_perenne_hap1_final_cleaned.gff > test.gff
+    ```
+* I used the two modified .json files (see [attribute](./scripts/translation_gff_attribute_to_embl_qualifier.json) and [feature](./scripts/translation_gff_feature_to_embl_feature.json)). The removal of the exons (which excludes the 'FT exon' lines in the EMBL flat file) was needed to get rid of the 'Abutting exons...' errors
+
+## Data steward part
+
+* I ensured that the manifest created was still valid, did a validation and submission.
+
 * Receipt:
-    ´´´
+    ```
+    INFO : Connecting to FTP server : webin2.ebi.ac.uk
+    INFO : Creating report file: /home/yvonnek/Linum_yvonne/Perenne-nuclear/./webin-cli.report
+    INFO : Uploading file: /home/yvonnek/Linum_yvonne/Perenne-nuclear/Linum_perenne_hap1_final_cleaned_TSS_transcript_updated.embl.gz
+    INFO : Files have been successfully uploaded.
+    INFO : The submission has been completed successfully. The following analysis accession was assigned to the submission: ERZ30693207
     ```

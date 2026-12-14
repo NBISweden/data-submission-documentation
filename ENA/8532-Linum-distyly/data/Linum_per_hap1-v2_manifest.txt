@@ -1,6 +1,6 @@
 STUDY           PRJEB87194
 SAMPLE          SAMEA116906127
-ASSEMBLYNAME    Linum_perenne_haplotype_1_assembly_n_2026_06.2
+ASSEMBLYNAME    Linum_perenne_haplotype_1_assembly_n_2026_06_2
 ASSEMBLY_TYPE   isolate
 COVERAGE        30
 PROGRAM         Hifiasm
