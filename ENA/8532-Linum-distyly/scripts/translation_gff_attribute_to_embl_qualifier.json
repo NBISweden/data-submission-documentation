@@ -1,0 +1,52 @@
+{
+"cov": {
+    "source": "cov",
+    "target": "note",
+    "prefix": "coverage:"
+},
+"fPKM": {
+    "source": "fPKM",
+    "target": "note",
+    "prefix": "FPKM:"
+},
+"tPM": {
+    "source": "tPM",
+    "target": "note",
+    "prefix": "TPM:"
+},
+"_AED": {
+    "source": "_AED",
+    "target": "note",
+    "prefix": "MAKER_AED:"
+},
+"_eAED": {
+    "source": "_eAED",
+    "target": "note",
+    "prefix": "MAKER_eAED:"
+},
+"_QI": {
+    "source": "_QI",
+    "target": "note",
+    "prefix": "MAKER_QI:"
+},
+"makerName": {
+    "source": "makerName",
+    "target": "note",
+    "prefix": "makerName:"
+},
+"gene_id": {
+    "source": "gene_id",
+    "target": "note",
+    "prefix": "original_gene_id:"
+},
+"transcript_id": {
+    "source": "transcript_id",
+    "target": "note",
+    "prefix": "original_transcript_id:"
+},
+"uniprot_id": {
+    "source": "uniprot_id",
+    "target": "db_xref",
+    "prefix": "UniProtKB/TrEMBL:"
+}
+}
